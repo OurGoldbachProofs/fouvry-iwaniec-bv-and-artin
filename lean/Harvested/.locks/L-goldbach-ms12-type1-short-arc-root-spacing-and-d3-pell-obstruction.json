@@ -1,0 +1,12 @@
+{
+  "files": {
+    "Conjectures/Goldbach/Ms12Type1ShortArcRootSpacingAndD3PellObstruction.lean": "c1fb96a6cb9c22e981753a138d54aa314f2fb637abcece30a9b64315ee65fed7"
+  },
+  "harvested_at": "2026-12-17T14:44:31Z",
+  "module": "Conjectures.Goldbach.Ms12Type1ShortArcRootSpacingAndD3PellObstruction",
+  "needs_shim": false,
+  "schema_version": 2,
+  "source": "OurGoldbachProofs, Manuscript 12 (Dec 2026), §3.3 Lemma & Proof and §5.2",
+  "task_id": "L-goldbach-ms12-type1-short-arc-root-spacing-and-d3-pell-obstruction",
+  "upstream_commit": "9eb8e9b6862a9eb0ebcbfc3eee5f97513ef2cc71"
+}
